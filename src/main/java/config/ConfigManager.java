@@ -27,7 +27,7 @@ public class ConfigManager {
     }
 
 
-    //used to provided access to the content in properties,, provides controlled access
+    //used to provided access to the content in properties, provides controlled access
     public static Properties getProperties(){
         return properties;
     }
